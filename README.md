@@ -2,7 +2,7 @@
 <h3 align="center">Aspiring Software Engineer | AI & Cloud Enthusiast | CSE Student @ GCU Bengaluru</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6A0DAD&center=true&vCenter=true&width=500&lines=Computer+Vision+%7C+Deep+Learning+%7C+Python;Open+to+Research+Internships!" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6A0DAD&center=true&vCenter=true&width=500&lines=Open+to+Internships+%26+Collaborations!;Lets+build+something+amazing+together!" />
 </p>
 
 ---
