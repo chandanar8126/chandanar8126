@@ -9,7 +9,7 @@
 
 ### About Me
 - 🎓 B.E. CSE @ Garden City University, Bengaluru — CGPA: 9.48
-- 🔭 Building real-world AI/ML projects
+- 🔭 Building real-world  projects
 - 🌱 Exploring AI/ML
 - 🏆 2nd Prize — Paper Presentation, MITS Technical Event, Madanapalle
 - 💼 IEEE General Secretary, Student Branch @ GCU (2025–Present)
